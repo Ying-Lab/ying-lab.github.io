@@ -12,7 +12,6 @@ import dengtingzhiPhoto from '@/assets/team/dengtingzhi.jpg'
 import caolanPhoto from '@/assets/team/caolan.jpg'
 import baipeihaoPhoto from '@/assets/team/baipeihao.jpg'
 import chenfufengPhoto from '@/assets/team/chenfufeng.jpg'
-import liuyanpengPhoto from '@/assets/team/liuyanpeng2026_phd.jpg'
 import liuziqiangPhoto from '@/assets/team/liuziqiang2026_phd.jpg'
 import zhangjiataoPhoto from '@/assets/team/zhangjiatao2026_phd.jpg'
 
@@ -87,13 +86,6 @@ const members = ref([
     role: '2025级博士生',
     description: '研究方向：多域学习、深度学习',
     imageUrl: chenfufengPhoto,
-  },
-  {
-    category: '博士生',
-    name: '刘延鹏',
-    role: '2026级博士生',
-    description: '研究方向：生物信息学、多组学数据分析',
-    imageUrl: liuyanpengPhoto,
   },
   {
     category: '博士生',
